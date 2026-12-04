@@ -1,6 +1,6 @@
 /* Regla 1: Selector universal */
 * {
-    font-family: Arial, sans-serif;
+    font-family: 'Roboto', sans-serif;
 }
 
 /* Regla 2: Body */
@@ -71,4 +71,42 @@ img {
     width: 100%;
     border: solid darkcyan 1px;
     border-radius: 5px;
+}
+
+
+/* Tabla de selectores */
+table {
+    width: 100%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+/* Celdas */
+th, td {
+    padding: 10px 12px;
+    text-align: left;
+}
+
+/* Encabezado */
+th {
+    background-color: darkcyan;
+    color: white;
+    font-weight: bold;
+}
+
+/* Filas alternando */
+tbody tr:nth-child(odd) {
+    background-color: lightgray;
+}
+
+tbody tr:nth-child(even) {
+    background-color: white;
+}
+
+/* Primera columna */
+td:first-child {
+    font-style: italic;
+    text-decoration: underline;
 }
